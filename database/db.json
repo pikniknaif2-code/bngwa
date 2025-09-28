@@ -1,0 +1,106 @@
+{
+  "user": {
+    "6282241182487@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 7,
+      "money": 0,
+      "premium": false,
+      "name": "Yamonica 𝓟𝓔"
+    },
+    "6281325600199:79@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "120363420063443735@g.us": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "6281325600199@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "Ndikz"
+    },
+    "6281949653378@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "𝓚"
+    },
+    "6281325600199:80@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "628977531088@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "Linkai Store"
+    },
+    "6281546567173@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 8,
+      "money": 0,
+      "premium": false,
+      "name": ".",
+      "companyLoginTime": 1758457148217,
+      "companyLoginCount": 12,
+      "companyStockChecks": 6,
+      "lastCompanyStockCheck": 1758435022197,
+      "companyPPRChecks": 7,
+      "lastCompanyPPRCheck": 1758457447615,
+      "companyConfirmPPRChecks": 2,
+      "lastCompanyConfirmPPRCheck": 1758434953926,
+      "companyPurchaseChecks": 4,
+      "lastCompanyPurchaseCheck": 1758457452855,
+      "companySalesChecks": 5,
+      "lastCompanySalesCheck": 1758457442281,
+      "companyAbsensiChecks": 2,
+      "lastCompanyAbsensiCheck": 1758457463448
+    },
+    "6287782560389:44@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "6289519990989@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "~ Sara’sjamilah",
+      "companyLoginTime": 1758435549608,
+      "companyLoginCount": 1,
+      "companyPPRChecks": 1,
+      "lastCompanyPPRCheck": 1758435585593
+    }
+  },
+  "group": {
+    "120363420063443735@g.us": {
+      "welcome": true,
+      "mute": false,
+      "textLeave": "Hyoo @user",
+      "textWelcome": "halo @user"
+    }
+  },
+  "owner": [
+    "undefined@s.whatsapp.net",
+    "6281325500199@s.whatsapp.net",
+    "6281949653378@s.whatsapp.net",
+    "6289519990989@s.whatsapp.net"
+  ]
+}
